@@ -2,6 +2,15 @@
 
 <!-- version list -->
 
+## v1.2.4 (2026-12-18)
+
+### Bug Fixes
+
+- **deps**: Update filelock to patched release
+  ([#12](https://github.com/XAIDeep/bayesian-llm-guard/pull/12),
+  [`9a44ca9`](https://github.com/XAIDeep/bayesian-llm-guard/commit/9a44ca9f0f31d89bcc8bf309dedbde9646d13493))
+
+
 ## v1.2.3 (2026-11-09)
 
 ### Bug Fixes
